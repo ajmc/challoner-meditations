@@ -1,5 +1,7 @@
 # Challoner's Meditations for Every Day in the Year
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762077.svg)](https://doi.org/10.5281/zenodo.24762077)
+
 Bishop Richard Challoner's *Considerations upon Christian Truths and Christian Duties, Digested into Meditations for Every Day in the Year* (1753), a meditation for every day, long the standard book of mental prayer for English-speaking Catholics.
 
 Prepared by Andrew McAlorum ([ORCID 0009-0001-0877-2043](https://orcid.org/0009-0001-0877-2043)) for [Way of Saints](https://wayofsaints.com).
@@ -69,7 +71,7 @@ Spelling, capitals and punctuation are the book's.
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or the DOI on the release's Zenodo page. Please cite the original book as
+Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762077](https://doi.org/10.5281/zenodo.24762077), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762078](https://doi.org/10.5281/zenodo.24762078)). Please cite the original book as
 well, as given under Source.
 
 ## Corrections
